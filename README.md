@@ -1,5 +1,7 @@
 # mcp-local-leads
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ellokillox-mcp-local-leads-ce0dc608/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ellokillox-mcp-local-leads-ce0dc608)
+
 [![ellokillox/mcp-local-leads MCP server](https://glama.ai/mcp/servers/ellokillox/mcp-local-leads/badges/score.svg)](https://glama.ai/mcp/servers/ellokillox/mcp-local-leads)
 
 [![tests](https://github.com/ellokillox/mcp-local-leads/actions/workflows/test.yml/badge.svg)](https://github.com/ellokillox/mcp-local-leads/actions/workflows/test.yml)
